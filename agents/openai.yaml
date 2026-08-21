@@ -1,0 +1,4 @@
+interface:
+  display_name: "狗哥抖音封面"
+  short_description: "同步生成3:4竖版与4:3横版两套抖音封面五要素提示词"
+  default_prompt: "使用 $gbro-cover-design 根据我的视频主题和参考图同步生成3:4竖版与4:3横版抖音封面提示词。"
